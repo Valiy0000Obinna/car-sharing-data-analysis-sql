@@ -92,7 +92,7 @@ July was selected for further analysis because it recorded the highest average m
 
 ## Repository Structure
 
-text
+
 Car-Sharing-Data-Analysis/
 │
 ├── README.md
